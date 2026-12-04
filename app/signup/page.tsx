@@ -1,11 +1,23 @@
 "use client";
 import { useState } from "react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { authApi } from "../_lib/api";
+import { useAuth } from "../_components/authContext";
+import { useLanguage } from "../_components/languageContext";
+import Notification from "../_components/notification";
+
 export default function Signup() {
+  const router = useRouter();
+  const { login } = useAuth();
+  const { t } = useLanguage();
   const [handle, setHandle] = useState({
     username: "",
     email: "",
     password: "",
   });
+  const [error, setError] = useState("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
   const HandleInput = (e: React.ChangeEvent<HTMLInputElement>) => {
     setHandle({
@@ -14,45 +26,51 @@ export default function Signup() {
     });
   };
 
-  const handleSignup = async () => {
+  const handleSignup = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setError("");
+    setIsSubmitting(true);
     try {
-      const response = await fetch("http://localhost:8080/signup", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify(handle),
-      });
-      const data = await response.json();
-      console.log("Signup successful", data);
-    } catch (error) {
-      console.log("Signup error:", error);
+      const token = await authApi.signup(handle.username, handle.email, handle.password);
+      login(token);
+      router.push("/dashboard");
+    } catch (err) {
+      setError((err as Error).message);
+    } finally {
+      setIsSubmitting(false);
     }
   };
+
   return (
-    <div>
-      <h1>Signup</h1>
-      <input
-        name="username"
-        placeholder="Username"
-        value={handle.username}
-        onChange={HandleInput}
-      />
-      <input
-        name="email"
-        type="email"
-        placeholder="Email"
-        value={handle.email}
-        onChange={HandleInput}
-      />
-      <input
-        name="password"
-        type="password"
-        placeholder="Password"
-        value={handle.password}
-        onChange={HandleInput}
-      />
-      <button onClick={handleSignup}>Signup</button>
-    </div>
+    <form className="card auth-card" onSubmit={handleSignup}>
+      <h1>{t("auth.signup")}</h1>
+      {error && <Notification type="error" message={error} />}
+      <label>
+        {t("auth.username")}
+        <input className="input" name="username" required value={handle.username} onChange={HandleInput} />
+      </label>
+      <label>
+        {t("auth.email")}
+        <input className="input" name="email" type="email" required value={handle.email} onChange={HandleInput} />
+      </label>
+      <label>
+        {t("auth.passwordHint")}
+        <input
+          className="input"
+          name="password"
+          type="password"
+          required
+          minLength={6}
+          value={handle.password}
+          onChange={HandleInput}
+        />
+      </label>
+      <button className="btn" type="submit" disabled={isSubmitting}>
+        {isSubmitting ? t("common.wait") : t("auth.signup")}
+      </button>
+      <p className="muted small">
+        {t("auth.haveAccount")} <Link href="/login" className="success-text">{t("auth.login")}</Link>
+      </p>
+    </form>
   );
 }
