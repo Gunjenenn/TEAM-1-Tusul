@@ -7,7 +7,7 @@ import Navbar from "./_components/navbar";
 import LoadingState from "./_components/loadingState";
 
 export const metadata: Metadata = {
-  title: "Монгол Гал Тогоо",
+  title: "Tanii Minii kiichen",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

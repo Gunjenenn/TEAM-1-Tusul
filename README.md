@@ -1,4 +1,4 @@
-# Mongol Kitchen
+# Tanii Minii kiichen
 
 Manage the ingredients you have at home and find traditional Mongolian recipes you can cook with them.
 
@@ -15,7 +15,6 @@ npm run seed              # imports ingredients + recipes (safe to run again)
 npm run dev               # http://localhost:8080
 
 # Frontend (new terminal, project root)
-cp .env.example .env.local   # NEXT_PUBLIC_API_URL=http://localhost:8080
 npm install
 npm run dev                  # http://localhost:3000
 ```
