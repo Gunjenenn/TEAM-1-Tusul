@@ -1,0 +1,422 @@
+[
+  {
+    "Dish Name": "Buuz (Бууз)",
+    "Description": "Traditional large steamed dumplings filled with minced meat. A staple for Lunar New Year.",
+    "Ingredients": "500g ground mutton/beef, 1 minced onion, 2 cloves minced garlic, salt, pepper. Dough: 2 cups flour, 3/4 cup water.",
+    "Preparation Instructions": "1. Mix flour and water for dough; let rest 20 mins."
+  },
+  {
+    "Preparation Instructions": "2. Mix meat, onion, garlic, salt, pepper."
+  },
+  {
+    "Preparation Instructions": "3. Roll dough into circles, add filling, pinch closed."
+  },
+  {
+    "Preparation Instructions": "4. Steam 15–20 mins."
+  },
+  {
+    "Dish Name": "Khuushuur (Хуушуур)",
+    "Description": "Fried, half-moon shaped meat pastries.",
+    "Ingredients": "500g ground mutton/beef, 1 diced onion, salt, pepper. Dough: 2 cups flour, 3/4 cup water. Frying oil.",
+    "Preparation Instructions": "1. Mix dough; let rest 20 mins."
+  },
+  {
+    "Preparation Instructions": "2. Combine meat and seasonings."
+  },
+  {
+    "Preparation Instructions": "3. Roll dough, add filling, fold into half-moon, seal."
+  },
+  {
+    "Preparation Instructions": "4. Deep fry until golden."
+  },
+  {
+    "Dish Name": "Tsuivan (Цуйван)",
+    "Description": "Hearty noodle stir-fry with handmade noodles, meat, and vegetables.",
+    "Ingredients": "400g sliced mutton/beef, 3 cups flour, 1 sliced onion, 1 julienned carrot, 1/2 sliced cabbage, oil, salt, pepper.",
+    "Preparation Instructions": "1. Make stiff dough, cut into thin noodles."
+  },
+  {
+    "Preparation Instructions": "2. Sauté meat and onions."
+  },
+  {
+    "Preparation Instructions": "3. Add carrots and cabbage."
+  },
+  {
+    "Preparation Instructions": "4. Place noodles on top, add water, steam 10–15 mins."
+  },
+  {
+    "Preparation Instructions": "5. Stir before serving."
+  },
+  {
+    "Dish Name": "Khorkhog (Хорхог)",
+    "Description": "Mongolian barbecue cooked inside a container using red-hot river stones.",
+    "Ingredients": "1.5 kg bone-in lamb/goat, 3-4 quartered potatoes, 2 chopped carrots, 1 quartered onion, 1 chopped cabbage, salt, smooth river stones.",
+    "Preparation Instructions": "1. Heat river stones until red-hot."
+  },
+  {
+    "Preparation Instructions": "2. Layer meat, hot stones, and vegetables in metal container."
+  },
+  {
+    "Preparation Instructions": "3. Add salt and a little water."
+  },
+  {
+    "Preparation Instructions": "4. Seal tightly; cook 1.5–2 hours."
+  },
+  {
+    "Dish Name": "Budaatai Khuurga (Будаатай хуурга)",
+    "Description": "Mongolian-style fried rice with shredded meat and vegetables.",
+    "Ingredients": "300g shredded beef/lamb, 2 cups cooked rice, 1 sliced onion, 1 shredded carrot, 1/2 shredded cabbage, 1 sliced bell pepper, oil, salt, pepper.",
+    "Preparation Instructions": "1. Stir-fry meat in oil."
+  },
+  {
+    "Preparation Instructions": "2. Add vegetables; cook until tender."
+  },
+  {
+    "Preparation Instructions": "3. Add cooked rice and heat through."
+  },
+  {
+    "Preparation Instructions": "4. Season with salt and pepper."
+  },
+  {
+    "Dish Name": "Bantan (Бантан)",
+    "Description": "Soothing meat and flour soup.",
+    "Ingredients": "300g finely diced meat, 4 cups water/broth, 1/2 cup flour, 2 chopped spring onions, salt, pepper.",
+    "Preparation Instructions": "1. Simmer diced meat in broth until tender."
+  },
+  {
+    "Preparation Instructions": "2. Whisk flour with cold water into a paste."
+  },
+  {
+    "Preparation Instructions": "3. Slowly stir paste into simmering broth."
+  },
+  {
+    "Preparation Instructions": "4. Season and garnish."
+  },
+  {
+    "Dish Name": "Suutei Tsai (Сүүтэй цай)",
+    "Description": "Traditional salty milk tea.",
+    "Ingredients": "Water, milk (cow/sheep/camel), black tea leaves, salt.",
+    "Preparation Instructions": "1. Boil water, add tea leaves."
+  },
+  {
+    "Preparation Instructions": "2. Add milk, bring to simmer."
+  },
+  {
+    "Preparation Instructions": "3. Ladle and pour repeatedly to aerate."
+  },
+  {
+    "Preparation Instructions": "4. Add salt to taste, strain."
+  },
+  {
+    "Dish Name": "Boodog (Боодог)",
+    "Description": "Barbecue cooked inside the animal's own skin using hot stones.",
+    "Ingredients": "1 whole goat or marmot, smooth river stones, salt, onions, potatoes.",
+    "Preparation Instructions": "1. Remove meat/bones through neck, leaving skin intact."
+  },
+  {
+    "Preparation Instructions": "2. Heat stones until red-hot."
+  },
+  {
+    "Preparation Instructions": "3. Stuff skin with meat, vegetables, hot stones, tie shut."
+  },
+  {
+    "Preparation Instructions": "4. Cook from inside out."
+  },
+  {
+    "Dish Name": "Bansh (Банш)",
+    "Description": "Small Mongolian dumplings, boiled in soup or fried.",
+    "Ingredients": "Minced mutton/beef, onion, garlic, salt. Dough: Flour, water.",
+    "Preparation Instructions": "1. Make dough, roll into small circles."
+  },
+  {
+    "Preparation Instructions": "2. Fill with meat mixture, pinch shut."
+  },
+  {
+    "Preparation Instructions": "3. Boil in broth or deep-fry."
+  },
+  {
+    "Dish Name": "Guriltai Shul (Гурилтай шөл)",
+    "Description": "Hearty noodle and meat soup.",
+    "Ingredients": "Mutton/beef, potatoes, carrots, onions, flour, water, salt.",
+    "Preparation Instructions": "1. Make dough, cut into thin noodles."
+  },
+  {
+    "Preparation Instructions": "2. Sauté meat and vegetables."
+  },
+  {
+    "Preparation Instructions": "3. Add water, boil until vegetables are soft."
+  },
+  {
+    "Preparation Instructions": "4. Drop fresh noodles in and cook 3-5 mins."
+  },
+  {
+    "Dish Name": "Boortsog (Боорцог)",
+    "Description": "Deep-fried sweet dough pieces.",
+    "Ingredients": "3 cups flour, 1 cup warm water/milk, 2 tbsp butter, 2 tbsp sugar, 1 tsp yeast, frying oil.",
+    "Preparation Instructions": "1. Dissolve yeast/sugar, mix with flour and butter."
+  },
+  {
+    "Preparation Instructions": "2. Let dough rest."
+  },
+  {
+    "Preparation Instructions": "3. Cut into strips or twists."
+  },
+  {
+    "Preparation Instructions": "4. Deep fry until golden."
+  },
+  {
+    "Dish Name": "Chanasan Makh (Чанасан мах)",
+    "Description": "Large chunks of simply boiled meat.",
+    "Ingredients": "Bone-in, fatty mutton/beef, water, salt.",
+    "Preparation Instructions": "1. Cut meat into large chunks."
+  },
+  {
+    "Preparation Instructions": "2. Submerge in salted water."
+  },
+  {
+    "Preparation Instructions": "3. Boil until tender."
+  },
+  {
+    "Preparation Instructions": "4. Slice with small knife to eat."
+  },
+  {
+    "Dish Name": "Mantuu (Мантуу)",
+    "Description": "Fluffy steamed yeast buns, often served with meat dishes or tea.",
+    "Ingredients": "3 cups flour, 1 tsp yeast, 1 tbsp sugar, 1 cup warm water, pinch of salt, oil.",
+    "Preparation Instructions": "1. Dissolve yeast and sugar in warm water."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "2. Mix with flour and salt; knead and let rise 1 hour."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "3. Shape into round buns; rest 15 mins."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "4. Steam 15–20 mins."
+  },
+  {
+    "Dish Name": "Banshtai Tsai (Банштай цай)",
+    "Description": "Small meat dumplings cooked in salty Mongolian milk tea.",
+    "Ingredients": "20 bansh (small dumplings), 1 L water, 2 cups milk, 1 tbsp green tea, salt.",
+    "Preparation Instructions": "1. Boil water with green tea; strain."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "2. Add milk and salt; bring to a boil."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "3. Add bansh and cook 8–10 mins."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "4. Serve hot in bowls."
+  },
+  {
+    "Dish Name": "Khuitsaa (Хуйцаа)",
+    "Description": "Hearty mutton and vegetable stew with potatoes and carrots.",
+    "Ingredients": "500g mutton chunks, 3 potatoes, 2 carrots, 1 onion, 1/4 cabbage, salt, pepper, water.",
+    "Preparation Instructions": "1. Brown mutton in a pot with oil."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "2. Add onion and carrots; sauté 5 mins."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "3. Add potatoes, cabbage, water, salt, pepper."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "4. Simmer covered 45–60 mins."
+  },
+  {
+    "Dish Name": "Gulyash (Гуляш)",
+    "Description": "Mongolian-style beef goulash in thick gravy, served with rice or mashed potatoes.",
+    "Ingredients": "500g beef cubes, 1 onion, 1 carrot, 2 tbsp tomato paste, 1 tbsp flour, salt, pepper, water.",
+    "Preparation Instructions": "1. Fry beef until browned."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "2. Add onion, carrot, tomato paste; cook 5 mins."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "3. Stir in flour, add water, salt, pepper."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "4. Simmer 40 mins until thick; serve with rice."
+  },
+  {
+    "Dish Name": "Shorlog (Шорлог)",
+    "Description": "Grilled marinated meat skewers with onions and peppers.",
+    "Ingredients": "600g mutton/beef cubes, 2 onions, 1 bell pepper, salt, pepper, vinegar, oil.",
+    "Preparation Instructions": "1. Marinate meat with onion, salt, pepper, vinegar 2+ hours."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "2. Thread meat and vegetables onto skewers."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "3. Grill over hot coals, turning often."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "4. Cook 15–20 mins until done."
+  },
+  {
+    "Dish Name": "Piroshki (Пирошки)",
+    "Description": "Fried yeast pastries filled with minced meat or potatoes.",
+    "Ingredients": "3 cups flour, 1 tsp yeast, 1 cup warm milk, 1 egg, 400g minced meat, 1 onion, salt, oil.",
+    "Preparation Instructions": "1. Make yeast dough with flour, milk, egg; let rise 1 hour."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "2. Fry minced meat with onion, salt, pepper."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "3. Fill dough pieces and seal into ovals."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "4. Fry in oil until golden on both sides."
+  },
+  {
+    "Dish Name": "Gedes Dotor (Гэдэс дотор)",
+    "Description": "Boiled sheep offal (intestines, liver, stomach) — a traditional countryside dish.",
+    "Ingredients": "Sheep intestines, stomach, liver, heart, kidneys, blood sausage, salt, water.",
+    "Preparation Instructions": "1. Clean intestines and stomach thoroughly."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "2. Fill intestines with blood mixture to make sausage."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "3. Boil all organs in salted water."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "4. Cook 40–60 mins; slice and serve hot."
+  },
+  {
+    "Dish Name": "Ul Boov (Ул боов)",
+    "Description": "Layered shortbread biscuits stacked for Tsagaan Sar (Lunar New Year).",
+    "Ingredients": "4 cups flour, 1 cup sugar, 200g butter/sheep fat, 1 cup milk, decorative stamp.",
+    "Preparation Instructions": "1. Mix flour, sugar, melted fat, and milk into firm dough."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "2. Shape into oval cakes and press with stamp."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "3. Deep fry in oil until lightly golden."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "4. Cool and stack in odd-numbered layers."
+  },
+  {
+    "Dish Name": "Uuts (Ууц)",
+    "Description": "Whole boiled sheep back and tail, centerpiece of the Tsagaan Sar table.",
+    "Ingredients": "1 sheep back with tail (uuts), salt, water.",
+    "Preparation Instructions": "1. Clean and trim sheep back."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "2. Place in large pot with salted water."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "3. Boil slowly 2–3 hours until tender."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "4. Serve whole; slice at the table."
+  },
+  {
+    "Dish Name": "Budaatai Shul (Будаатай шөл)",
+    "Description": "Light meat soup with rice and vegetables.",
+    "Ingredients": "300g mutton/beef, 1/2 cup rice, 1 potato, 1 carrot, 1 onion, salt, water.",
+    "Preparation Instructions": "1. Boil diced meat in water 30 mins."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "2. Add rinsed rice; cook 10 mins."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "3. Add potato, carrot, onion, salt."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "4. Simmer 15 mins until vegetables are soft."
+  }
+]

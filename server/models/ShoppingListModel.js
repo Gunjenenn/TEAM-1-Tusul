@@ -1,6 +1,6 @@
 import mongoose from "mongoose"
 
-const ShoppingListSchema = new mongoose.schema(
+const ShoppingListSchema = new mongoose.Schema(
     {
         household: {
             type: mongoose.Schema.Types.ObjectId,
@@ -18,18 +18,18 @@ const ShoppingListSchema = new mongoose.schema(
         },
 
         unit: {
-            type: Number,
+            type: String,
             required: true
         },
 
         isPurchased: {
             type: Boolean,
-            required: true
+            default: false
         },
 
         addedAt: {
             type: Date,
-            required: true
+            default: Date.now
         }
     },
     {
