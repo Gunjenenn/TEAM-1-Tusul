@@ -24,17 +24,15 @@ app.use('/', shoppingListRoute)
 app.use('/', favoriteRoute)
 app.use('/', mealPlanRoute)
 
-const startServer = async () => {
-  try {
-    await mongoose.connect(process.env.MONGODB_URI);
-    console.log("MongoDB connected");
-    app.listen(PORT, () => {
-      console.log(`Server listening on port ${PORT}`)
-    })
-  } catch (error) {
-    console.log("MongoDB connection error:", error.message);
-    process.exit(1);
-  }
-};
+mongoose
+  .connect(process.env.MONGODB_URI)
+  .then(() => console.log("MongoDB connected"))
+  .catch((error) => console.log("MongoDB connection error:", error.message))
 
-startServer()
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`Server listening on port ${PORT}`)
+  })
+}
+
+export default app
