@@ -1,0 +1,218 @@
+{
+  "_comment": "Each recipe (by English dish name) -> list of ingredient IDs from ingredients.json / mongolianIngredients.json. Built from the 'Ingredients' text of traditionalMeals.json and dairyProducts.json. 'alternatives' = ingredients that can replace the main one (e.g. 'mutton/beef'). quantity null = 'to taste'.",
+
+  "Buuz": [
+    { "id": 2001, "quantity": 500, "unit": "г", "alternatives": [387, 512, 193] },
+    { "id": 364, "quantity": 1, "unit": "ширхэг", "alternatives": [227] },
+    { "id": 149, "quantity": 2, "unit": "хумс" },
+    { "id": 281, "quantity": null, "unit": "" },
+    { "id": 29, "quantity": null, "unit": "", "alternatives": [244] },
+    { "id": 137, "quantity": 2, "unit": "аяга", "alternatives": [248, 658] },
+    { "id": 333, "quantity": 0.75, "unit": "аяга" }
+  ],
+  "Khuushuur": [
+    { "id": 2001, "quantity": 500, "unit": "г", "alternatives": [387, 512, 193] },
+    { "id": 364, "quantity": 1, "unit": "ширхэг", "alternatives": [227] },
+    { "id": 281, "quantity": null, "unit": "" },
+    { "id": 29, "quantity": null, "unit": "", "alternatives": [244] },
+    { "id": 137, "quantity": 2, "unit": "аяга", "alternatives": [248, 658] },
+    { "id": 333, "quantity": 0.75, "unit": "аяга" },
+    { "id": 223, "quantity": null, "unit": "", "alternatives": [327, 307] }
+  ],
+  "Tsuivan": [
+    { "id": 2001, "quantity": 400, "unit": "г", "alternatives": [3, 191] },
+    { "id": 137, "quantity": 3, "unit": "аяга", "alternatives": [248, 658] },
+    { "id": 364, "quantity": 1, "unit": "ширхэг", "alternatives": [227] },
+    { "id": 49, "quantity": 1, "unit": "ширхэг" },
+    { "id": 440, "quantity": 0.5, "unit": "ширхэг" },
+    { "id": 223, "quantity": null, "unit": "", "alternatives": [327, 307] },
+    { "id": 281, "quantity": null, "unit": "" },
+    { "id": 29, "quantity": null, "unit": "", "alternatives": [244] }
+  ],
+  "Khorkhog": [
+    { "id": 191, "quantity": 1.5, "unit": "кг", "alternatives": [553, 2001] },
+    { "id": 253, "quantity": 4, "unit": "ширхэг" },
+    { "id": 49, "quantity": 2, "unit": "ширхэг" },
+    { "id": 364, "quantity": 1, "unit": "ширхэг", "alternatives": [227] },
+    { "id": 440, "quantity": 1, "unit": "ширхэг" },
+    { "id": 281, "quantity": null, "unit": "" }
+  ],
+  "Budaatai Khuurga": [
+    { "id": 3, "quantity": 300, "unit": "г", "alternatives": [191, 2001] },
+    { "id": 268, "quantity": 2, "unit": "аяга" },
+    { "id": 364, "quantity": 1, "unit": "ширхэг", "alternatives": [227] },
+    { "id": 49, "quantity": 1, "unit": "ширхэг" },
+    { "id": 440, "quantity": 0.5, "unit": "ширхэг" },
+    { "id": 264, "quantity": 1, "unit": "ширхэг", "alternatives": [425] },
+    { "id": 223, "quantity": null, "unit": "", "alternatives": [327, 307] },
+    { "id": 281, "quantity": null, "unit": "" },
+    { "id": 29, "quantity": null, "unit": "", "alternatives": [244] }
+  ],
+  "Bantan": [
+    { "id": 2001, "quantity": 300, "unit": "г", "alternatives": [3, 191] },
+    { "id": 333, "quantity": 4, "unit": "аяга", "alternatives": [761, 26] },
+    { "id": 137, "quantity": 0.5, "unit": "аяга", "alternatives": [248, 658] },
+    { "id": 301, "quantity": 2, "unit": "ширхэг" },
+    { "id": 281, "quantity": null, "unit": "" },
+    { "id": 29, "quantity": null, "unit": "", "alternatives": [244] }
+  ],
+  "Suutei Tsai": [
+    { "id": 333, "quantity": null, "unit": "" },
+    { "id": 211, "quantity": null, "unit": "", "alternatives": [339, 2005] },
+    { "id": 2002, "quantity": null, "unit": "" },
+    { "id": 281, "quantity": null, "unit": "" }
+  ],
+  "Boodog": [
+    { "id": 553, "quantity": 1, "unit": "ширхэг", "alternatives": [2016] },
+    { "id": 281, "quantity": null, "unit": "" },
+    { "id": 364, "quantity": null, "unit": "", "alternatives": [227] },
+    { "id": 253, "quantity": null, "unit": "" }
+  ],
+  "Bansh": [
+    { "id": 2001, "quantity": null, "unit": "", "alternatives": [387, 512, 193] },
+    { "id": 364, "quantity": null, "unit": "", "alternatives": [227] },
+    { "id": 149, "quantity": null, "unit": "" },
+    { "id": 281, "quantity": null, "unit": "" },
+    { "id": 137, "quantity": null, "unit": "", "alternatives": [248, 658] },
+    { "id": 333, "quantity": null, "unit": "" }
+  ],
+  "Guriltai Shul": [
+    { "id": 2001, "quantity": null, "unit": "", "alternatives": [3, 191] },
+    { "id": 253, "quantity": null, "unit": "" },
+    { "id": 49, "quantity": null, "unit": "" },
+    { "id": 364, "quantity": null, "unit": "", "alternatives": [227] },
+    { "id": 137, "quantity": null, "unit": "", "alternatives": [248, 658] },
+    { "id": 333, "quantity": null, "unit": "" },
+    { "id": 281, "quantity": null, "unit": "" }
+  ],
+  "Boortsog": [
+    { "id": 137, "quantity": 3, "unit": "аяга", "alternatives": [248, 658] },
+    { "id": 333, "quantity": 1, "unit": "аяга", "alternatives": [211] },
+    { "id": 41, "quantity": 2, "unit": "хоолны халбага" },
+    { "id": 305, "quantity": 2, "unit": "хоолны халбага" },
+    { "id": 475, "quantity": 1, "unit": "цайны халбага", "alternatives": [647, 652] },
+    { "id": 223, "quantity": null, "unit": "", "alternatives": [327, 307] }
+  ],
+  "Chanasan Makh": [
+    { "id": 2001, "quantity": null, "unit": "", "alternatives": [3, 191] },
+    { "id": 333, "quantity": null, "unit": "" },
+    { "id": 281, "quantity": null, "unit": "" }
+  ],
+  "Mantuu": [
+    { "id": 137, "quantity": 3, "unit": "аяга", "alternatives": [248, 658] },
+    { "id": 475, "quantity": 1, "unit": "цайны халбага", "alternatives": [647, 652] },
+    { "id": 305, "quantity": 1, "unit": "хоолны халбага" },
+    { "id": 333, "quantity": 1, "unit": "аяга" },
+    { "id": 281, "quantity": null, "unit": "" },
+    { "id": 223, "quantity": null, "unit": "", "alternatives": [327, 307] }
+  ],
+  "Banshtai Tsai": [
+    { "id": 2011, "quantity": 20, "unit": "ширхэг" },
+    { "id": 333, "quantity": 1, "unit": "л" },
+    { "id": 211, "quantity": 2, "unit": "аяга", "alternatives": [339] },
+    { "id": 2003, "quantity": 1, "unit": "хоолны халбага" },
+    { "id": 281, "quantity": null, "unit": "" }
+  ],
+  "Khuitsaa": [
+    { "id": 2001, "quantity": 500, "unit": "г", "alternatives": [191] },
+    { "id": 253, "quantity": 3, "unit": "ширхэг" },
+    { "id": 49, "quantity": 2, "unit": "ширхэг" },
+    { "id": 364, "quantity": 1, "unit": "ширхэг", "alternatives": [227] },
+    { "id": 440, "quantity": 0.25, "unit": "ширхэг" },
+    { "id": 281, "quantity": null, "unit": "" },
+    { "id": 29, "quantity": null, "unit": "", "alternatives": [244] },
+    { "id": 333, "quantity": null, "unit": "" }
+  ],
+  "Gulyash": [
+    { "id": 3, "quantity": 500, "unit": "г" },
+    { "id": 364, "quantity": 1, "unit": "ширхэг", "alternatives": [227] },
+    { "id": 49, "quantity": 1, "unit": "ширхэг" },
+    { "id": 316, "quantity": 2, "unit": "хоолны халбага" },
+    { "id": 137, "quantity": 1, "unit": "хоолны халбага", "alternatives": [248, 658] },
+    { "id": 281, "quantity": null, "unit": "" },
+    { "id": 29, "quantity": null, "unit": "", "alternatives": [244] },
+    { "id": 333, "quantity": null, "unit": "" }
+  ],
+  "Shorlog": [
+    { "id": 2001, "quantity": 600, "unit": "г", "alternatives": [3, 191] },
+    { "id": 364, "quantity": 2, "unit": "ширхэг", "alternatives": [227] },
+    { "id": 264, "quantity": 1, "unit": "ширхэг", "alternatives": [425] },
+    { "id": 281, "quantity": null, "unit": "" },
+    { "id": 29, "quantity": null, "unit": "", "alternatives": [244] },
+    { "id": 332, "quantity": null, "unit": "" },
+    { "id": 223, "quantity": null, "unit": "", "alternatives": [327, 307] }
+  ],
+  "Piroshki": [
+    { "id": 137, "quantity": 3, "unit": "аяга", "alternatives": [248, 658] },
+    { "id": 475, "quantity": 1, "unit": "цайны халбага", "alternatives": [647, 652] },
+    { "id": 211, "quantity": 1, "unit": "аяга", "alternatives": [339] },
+    { "id": 123, "quantity": 1, "unit": "ширхэг", "alternatives": [483] },
+    { "id": 387, "quantity": 400, "unit": "г", "alternatives": [512, 193, 2001] },
+    { "id": 364, "quantity": 1, "unit": "ширхэг", "alternatives": [227] },
+    { "id": 281, "quantity": null, "unit": "" },
+    { "id": 223, "quantity": null, "unit": "", "alternatives": [327, 307] }
+  ],
+  "Gedes Dotor": [
+    { "id": 552, "quantity": null, "unit": "" },
+    { "id": 2012, "quantity": null, "unit": "" },
+    { "id": 2013, "quantity": null, "unit": "" },
+    { "id": 452, "quantity": null, "unit": "" },
+    { "id": 2014, "quantity": null, "unit": "" },
+    { "id": 281, "quantity": null, "unit": "" },
+    { "id": 333, "quantity": null, "unit": "" }
+  ],
+  "Ul Boov": [
+    { "id": 137, "quantity": 4, "unit": "аяга", "alternatives": [248, 658] },
+    { "id": 305, "quantity": 1, "unit": "аяга" },
+    { "id": 41, "quantity": 200, "unit": "г", "alternatives": [956] },
+    { "id": 211, "quantity": 1, "unit": "аяга", "alternatives": [339] }
+  ],
+  "Uuts": [
+    { "id": 2015, "quantity": 1, "unit": "ширхэг" },
+    { "id": 281, "quantity": null, "unit": "" },
+    { "id": 333, "quantity": null, "unit": "" }
+  ],
+  "Budaatai Shul": [
+    { "id": 2001, "quantity": 300, "unit": "г", "alternatives": [3, 191] },
+    { "id": 268, "quantity": 0.5, "unit": "аяга" },
+    { "id": 253, "quantity": 1, "unit": "ширхэг" },
+    { "id": 49, "quantity": 1, "unit": "ширхэг" },
+    { "id": 364, "quantity": 1, "unit": "ширхэг", "alternatives": [227] },
+    { "id": 281, "quantity": null, "unit": "" },
+    { "id": 333, "quantity": null, "unit": "" }
+  ],
+
+  "Aaruul": [{ "id": 211, "quantity": null, "unit": "", "alternatives": [339] }],
+  "Urum": [{ "id": 339, "quantity": null, "unit": "", "alternatives": [211] }],
+  "Airag": [{ "id": 2006, "quantity": null, "unit": "" }],
+  "Tarag": [
+    { "id": 211, "quantity": null, "unit": "", "alternatives": [339] },
+    { "id": 343, "quantity": 1, "unit": "хоолны халбага", "alternatives": [147] }
+  ],
+  "Byaslag": [
+    { "id": 211, "quantity": null, "unit": "", "alternatives": [339] },
+    { "id": 2004, "quantity": null, "unit": "", "alternatives": [343] }
+  ],
+  "Khailmag": [
+    { "id": 2007, "quantity": null, "unit": "", "alternatives": [353] },
+    { "id": 305, "quantity": null, "unit": "" },
+    { "id": 137, "quantity": null, "unit": "", "alternatives": [248, 658] }
+  ],
+  "Eezgii": [
+    { "id": 211, "quantity": null, "unit": "", "alternatives": [339] },
+    { "id": 1027, "quantity": null, "unit": "", "alternatives": [343] }
+  ],
+  "Shar Tos": [{ "id": 2009, "quantity": null, "unit": "", "alternatives": [2007] }],
+  "Tsagaan Tos": [{ "id": 2007, "quantity": null, "unit": "", "alternatives": [353, 176] }],
+  "Aarts": [{ "id": 1027, "quantity": null, "unit": "", "alternatives": [343] }],
+  "Khuruud": [
+    { "id": 2008, "quantity": null, "unit": "" },
+    { "id": 305, "quantity": null, "unit": "" }
+  ],
+  "Shimiin Arkhi": [{ "id": 343, "quantity": null, "unit": "", "alternatives": [2010] }],
+  "Zuukhii": [{ "id": 339, "quantity": null, "unit": "", "alternatives": [211] }],
+  "Khoormog": [
+    { "id": 2005, "quantity": null, "unit": "" },
+    { "id": 343, "quantity": null, "unit": "" }
+  ]
+}
