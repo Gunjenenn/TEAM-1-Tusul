@@ -1,0 +1,120 @@
+import {
+  Favorite,
+  Ingredient,
+  MealPlan,
+  MealType,
+  PantryItem,
+  Recipe,
+  ShoppingListItem,
+  User,
+} from "./types";
+import { getSavedLanguage, translate, translateServerMessage } from "./translations";
+
+const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8080";
+const TOKEN_KEY = "token";
+
+export function getToken(): string | null {
+  if (typeof window === "undefined") return null;
+  return localStorage.getItem(TOKEN_KEY);
+}
+
+export function saveToken(token: string): void {
+  localStorage.setItem(TOKEN_KEY, token);
+}
+
+export function removeToken(): void {
+  localStorage.removeItem(TOKEN_KEY);
+}
+
+type HttpMethod = "GET" | "POST" | "PUT" | "DELETE";
+
+async function apiRequest<T>(path: string, method: HttpMethod = "GET", body?: unknown): Promise<T> {
+  const headers: Record<string, string> = { "Content-Type": "application/json" };
+
+  const token = getToken();
+  if (token) headers.Authorization = `Bearer ${token}`;
+
+  let response: Response;
+  try {
+    response = await fetch(API_URL + path, {
+      method: method,
+      headers: headers,
+      body: body ? JSON.stringify(body) : undefined,
+    });
+  } catch {
+    throw new Error(translate(getSavedLanguage(), "error.network"));
+  }
+
+  const data = await response.json().catch(() => null);
+
+  if (!response.ok) {
+    if (response.status === 401) {
+      removeToken();
+      window.location.href = "/login";
+    }
+    throw new Error(getErrorMessage(data));
+  }
+
+  return data as T;
+}
+
+function getErrorMessage(data: unknown): string {
+  let message = "";
+  if (typeof data === "string") message = data;
+  if (data && typeof data === "object" && "message" in data) {
+    message = String((data as { message: unknown }).message);
+  }
+  return translateServerMessage(message, getSavedLanguage());
+}
+
+export const authApi = {
+  login: (email: string, password: string) =>
+    apiRequest<string>("/login", "POST", { email, password }),
+  signup: (username: string, email: string, password: string) =>
+    apiRequest<string>("/signup", "POST", { username, email, password }),
+  getProfile: () => apiRequest<User>("/profile"),
+  updateProfile: (username: string) =>
+    apiRequest<{ user: User; token: string }>("/profile", "PUT", { username }),
+};
+
+export const ingredientApi = {
+  getAll: () => apiRequest<Ingredient[]>("/ingredients"),
+  create: (ingredient: { name: string; nameEn: string; storageArea: string; expireDate: string }) =>
+    apiRequest<Ingredient>("/ingredients/addNewIngre", "POST", ingredient),
+};
+
+export const pantryApi = {
+  getAll: () => apiRequest<PantryItem[]>("/getIngredients"),
+  add: (ingredientId: string, quantity: number, unit: string, expiryDate?: string) =>
+    apiRequest<PantryItem>("/addingre", "POST", { ingredient: ingredientId, quantity, unit, expiryDate }),
+  update: (pantryId: string, quantity: number, unit: string, expiryDate?: string) =>
+    apiRequest<PantryItem>(`/pantry/${pantryId}`, "PUT", { quantity, unit, expiryDate }),
+  remove: (pantryId: string) => apiRequest<string>(`/pantry/${pantryId}`, "DELETE"),
+};
+
+export const recipeApi = {
+  getAll: () => apiRequest<Recipe[]>("/getRecipe"),
+  getById: (recipeId: string) => apiRequest<Recipe>(`/getRecipeById/${recipeId}`),
+};
+
+export const shoppingApi = {
+  getAll: () => apiRequest<ShoppingListItem[]>("/getShoppingList"),
+  add: (ingredientId: string, quantity: number, unit: string) =>
+    apiRequest<ShoppingListItem>("/addShoppingList", "POST", { ingredient: ingredientId, quantity, unit }),
+  markPurchased: (itemId: string) =>
+    apiRequest<ShoppingListItem>(`/updateShoppingList/${itemId}`, "PUT", { isPurchased: true }),
+  remove: (itemId: string) => apiRequest<string>(`/deleteShoppingList/${itemId}`, "DELETE"),
+};
+
+export const favoriteApi = {
+  getAll: () => apiRequest<Favorite[]>("/favorites"),
+  add: (recipeId: string) => apiRequest<Favorite>(`/favorites/${recipeId}`, "POST"),
+  remove: (recipeId: string) => apiRequest<string>(`/favorites/${recipeId}`, "DELETE"),
+};
+
+export const mealPlanApi = {
+  getAll: () => apiRequest<MealPlan[]>("/mealPlans"),
+  add: (recipeId: string, date: string, mealType: MealType) =>
+    apiRequest<MealPlan>("/mealPlans", "POST", { recipe: recipeId, date, mealType }),
+  remove: (mealPlanId: string) => apiRequest<string>(`/mealPlans/${mealPlanId}`, "DELETE"),
+};
