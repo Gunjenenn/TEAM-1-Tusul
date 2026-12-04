@@ -1,4 +1,3 @@
-
 import express from "express";
 import {
     addIngredients,
@@ -13,6 +12,6 @@ const router = express.Router();
 
 router.post("/addingre", authMiddleware, addIngredients);
 router.get("/getIngredients", authMiddleware, getIngredients);
-router.delete("/:ingredientId", authMiddleware, deleteIngredient);
-router.put('/:ingredientId', authMiddleware, updateIngredient);
+router.delete("/pantry/:pantryId", authMiddleware, deleteIngredient);
+router.put("/pantry/:pantryId", authMiddleware, updateIngredient);
 export default router;
