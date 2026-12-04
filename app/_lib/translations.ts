@@ -1,7 +1,7 @@
 export type Language = "mn" | "en";
 
 const mn = {
-  "app.name": "Монгол Гал Тогоо",
+  "app.name": "Tanii Minii kiichen",
   "common.save": "Хадгалах",
   "common.cancel": "Болих",
   "common.edit": "Засах",
@@ -174,7 +174,7 @@ const mn = {
 export type TranslationKey = keyof typeof mn;
 
 const en: Record<TranslationKey, string> = {
-  "app.name": "Mongol Kitchen",
+  "app.name": "Tanii Minii kiichen",
   "common.save": "Save",
   "common.cancel": "Cancel",
   "common.edit": "Edit",

@@ -1,4 +1,4 @@
-# Mongol Kitchen
+# Tanii Minii kiichen
 
 Manage the ingredients you have at home and find traditional Mongolian recipes you can cook with them.
 
