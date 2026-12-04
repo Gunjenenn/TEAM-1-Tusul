@@ -8,8 +8,6 @@ Next.js + React + TypeScript (frontend), Express + MongoDB/Mongoose + JWT (backe
 
 ```bash
 # Backend
-cd server
-cp .env.example .env      # set MONGODB_URI and JWT_SECRET
 npm install
 npm run seed              # imports ingredients + recipes (safe to run again)
 npm run dev               # http://localhost:8080
