@@ -4,22 +4,25 @@ const ShoppingListSchema = new mongoose.Schema(
     {
         household: {
             type: mongoose.Schema.Types.ObjectId,
+            ref: "Household",
             required: true
         },
 
         ingredient: {
             type: mongoose.Schema.Types.ObjectId,
+            ref: "Ingredients",
             required: true
         },
 
         quantity: {
             type: Number,
-            required: true
+            default: 1,
+            min: 0
         },
 
         unit: {
             type: String,
-            required: true
+            default: ""
         },
 
         isPurchased: {

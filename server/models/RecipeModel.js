@@ -5,10 +5,11 @@ const RecipeSchema = new mongoose.Schema(
     name: {
       type: String,
       required: true,
+      unique: true,
     },
     ingredientsText: {
       type: String,
-      required: true,
+      default: "",
     },
     ingredients: [
       {
@@ -17,13 +18,19 @@ const RecipeSchema = new mongoose.Schema(
           ref: "Ingredients",
           required: true,
         },
+        alternatives: [
+          {
+            type: mongoose.Schema.Types.ObjectId,
+            ref: "Ingredients",
+          },
+        ],
         quantity: {
           type: Number,
-          required: true,
+          default: null,
         },
         unit: {
           type: String,
-          required: true,
+          default: "",
         },
       },
     ],
@@ -35,7 +42,7 @@ const RecipeSchema = new mongoose.Schema(
 
     description: {
       type: String,
-      required: true,
+      default: "",
     },
 
     image: {
@@ -44,13 +51,28 @@ const RecipeSchema = new mongoose.Schema(
     },
 
     instructions: {
-      type: Array,
+      type: [String],
       required: true,
+    },
+
+    descriptionMn: {
+      type: String,
+      default: "",
+    },
+    instructionsMn: {
+      type: [String],
+      default: [],
     },
 
     cuisine: {
       type: String,
-      required: true,
+      default: "Mongolian",
+    },
+
+    category: {
+      type: String,
+      enum: ["meal", "dairy"],
+      default: "meal",
     },
   },
   {

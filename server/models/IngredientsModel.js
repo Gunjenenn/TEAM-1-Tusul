@@ -4,7 +4,8 @@ const IngredientsSchema = new mongoose.Schema(
   {
     ingredientId: {
       type: Number,
-      required: true
+      required: true,
+      unique: true
     },
     name: {
       type: String,
