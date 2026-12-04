@@ -1,50 +1,30 @@
-import mongoose from "mongoose"
+import mongoose from "mongoose";
 
 const IngredientsSchema = new mongoose.Schema(
-    {
-        name:{
-            type: String,
-            required: true
-        },
-
-        nameEn:{
-            type: String,
-            required: true
-        },
-
-        category:{
-            type: String,
-            required: true
-        }, 
-
-        image: {
-            type: String,
-            required: true
-        },
-
-        defaultUnit: {
-            type: Number,
-            required: true
-        },
-        availableUnit: {
-            type: Number,
-            required: true
-        },
-
-        isCommon: {
-            type: Boolean,
-            required: true
-        },
-
-        isActive: {
-            type: Boolean,
-            required: true
-        }
+  {
+    ingredientId: {
+      type: Number,
+      required: true
     },
-    {
-        timestamps: true
+    name: {
+      type: String,
+      required: true
+    },
+    nameEn: {
+      type: String,
+      required: true
+    },
+    expireDate: {
+      type: String
+    },
+    storageArea: {
+      type: String
     }
-)
+  },
+  {
+    timestamps: true
+  }
+);
 
-const ingredientsModel = mongoose.model("Ingredients", IngredientsSchema)
-export default ingredientsModel
+const ingredientsModel = mongoose.model("Ingredients", IngredientsSchema);
+export default ingredientsModel;

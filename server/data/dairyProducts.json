@@ -1,0 +1,218 @@
+[
+  {
+    "Dish Name": "Aaruul (Ааруул)",
+    "Description": "Hard, dried curds.",
+    "Ingredients": "Milk (cow, yak, or sheep).",
+    "Preparation Instructions": "1. Curdle milk, separate whey."
+  },
+  {
+    "Preparation Instructions": "2. Press curds tightly."
+  },
+  {
+    "Preparation Instructions": "3. Slice and dry outdoors until rock-hard."
+  },
+  {
+    "Dish Name": "Urum (Өрөм)",
+    "Description": "Thick, rich clotted cream.",
+    "Ingredients": "Fresh whole milk (yak or cow).",
+    "Preparation Instructions": "1. Heat milk slowly."
+  },
+  {
+    "Preparation Instructions": "2. Ladle and pour continuously to aerate."
+  },
+  {
+    "Preparation Instructions": "3. Cool overnight until cream layer forms on top."
+  },
+  {
+    "Dish Name": "Airag (Айраг)",
+    "Description": "Fermented mare's milk, slightly fizzy.",
+    "Ingredients": "Fresh mare's milk.",
+    "Preparation Instructions": "1. Pour milk into cowhide bag."
+  },
+  {
+    "Preparation Instructions": "2. Churn/beat vigorously thousands of times."
+  },
+  {
+    "Preparation Instructions": "3. Ferment for a few days."
+  },
+  {
+    "Dish Name": "Tarag (Тараг)",
+    "Description": "Traditional Mongolian yogurt.",
+    "Ingredients": "Warmed milk, a spoonful of existing yogurt (starter).",
+    "Preparation Instructions": "1. Boil milk, let cool until warm."
+  },
+  {
+    "Preparation Instructions": "2. Stir in starter."
+  },
+  {
+    "Preparation Instructions": "3. Wrap to keep warm, let sit 5-8 hours."
+  },
+  {
+    "Dish Name": "Byaslag (Бяслаг)",
+    "Description": "Mild, unaged, springy fresh cheese.",
+    "Ingredients": "Milk, kefir/yogurt (curdling agent).",
+    "Preparation Instructions": "1. Boil milk, add sour product to separate curds."
+  },
+  {
+    "Preparation Instructions": "2. Strain and wrap in cloth."
+  },
+  {
+    "Preparation Instructions": "3. Press between boards with stones to drain."
+  },
+  {
+    "Dish Name": "Khailmag (Хайлмаг)",
+    "Description": "Sweet dessert made of caramelized clotted cream.",
+    "Ingredients": "Urum (clotted cream), sugar, flour.",
+    "Preparation Instructions": "1. Melt Urum over fire."
+  },
+  {
+    "Preparation Instructions": "2. Stir in sugar and flour."
+  },
+  {
+    "Preparation Instructions": "3. Cook until caramelized and oils separate."
+  },
+  {
+    "Dish Name": "Eezgii (Ээзгий)",
+    "Description": "Sweet, crumbly cheese made by boiling down milk curds until caramelized.",
+    "Ingredients": "Fresh milk, sour milk or yogurt.",
+    "Preparation Instructions": "1. Boil milk and add sour milk to curdle."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "2. Simmer curds until liquid evaporates and they turn golden."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "3. Spread out to dry in the sun."
+  },
+  {
+    "Dish Name": "Shar Tos (Шар тос)",
+    "Description": "Clarified golden butter (ghee) used in cooking and tea.",
+    "Ingredients": "Tsagaan tos (white butter) or urum.",
+    "Preparation Instructions": "1. Melt butter slowly over low heat."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "2. Skim off foam; let milk solids settle."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "3. Pour off clear golden fat and store."
+  },
+  {
+    "Dish Name": "Tsagaan Tos (Цагаан тос)",
+    "Description": "Fresh white butter churned from urum or cream.",
+    "Ingredients": "Urum (clotted cream) or heavy cream.",
+    "Preparation Instructions": "1. Churn or whisk cream vigorously."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "2. Separate butter from buttermilk."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "3. Rinse with cold water and shape."
+  },
+  {
+    "Dish Name": "Aarts (Аарц)",
+    "Description": "Sour drained curd, eaten fresh or diluted into a drink.",
+    "Ingredients": "Sour milk or tarag (yogurt).",
+    "Preparation Instructions": "1. Boil sour milk until curds form."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "2. Strain through cloth bag."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "3. Let drain overnight; use fresh or dry into aaruul."
+  },
+  {
+    "Dish Name": "Khuruud (Хурууд)",
+    "Description": "Hard dried curd pieces made from khoormog or aarts, mild and slightly sweet.",
+    "Ingredients": "Aarts (drained curd), sugar (optional).",
+    "Preparation Instructions": "1. Press aarts to remove liquid."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "2. Cut or shape into small pieces."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "3. Dry in sun for several days."
+  },
+  {
+    "Dish Name": "Shimiin Arkhi (Шимийн архи)",
+    "Description": "Clear milk vodka distilled from fermented yogurt or airag.",
+    "Ingredients": "Fermented milk (tarag or airag).",
+    "Preparation Instructions": "1. Heat fermented milk in a pot with distilling lid."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "2. Collect condensed vapor in a cooled vessel."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "3. Store clear liquid; serve in small cups."
+  },
+  {
+    "Dish Name": "Zuukhii (Зөөхий)",
+    "Description": "Sour cream skimmed from fermented milk.",
+    "Ingredients": "Fresh whole milk.",
+    "Preparation Instructions": "1. Leave milk in a warm place to sour."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "2. Skim thick top layer."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "3. Chill and store in a jar."
+  },
+  {
+    "Dish Name": "Khoormog (Хоормог)",
+    "Description": "Fermented camel milk, tangy and slightly fizzy.",
+    "Ingredients": "Fresh camel milk, starter from previous batch.",
+    "Preparation Instructions": "1. Pour camel milk into a container with starter."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "2. Stir and churn several times a day."
+  },
+  {
+    "Dish Name": "",
+    "Description": "",
+    "Ingredients": "",
+    "Preparation Instructions": "3. Ferment 1–2 days until tangy."
+  }
+]
