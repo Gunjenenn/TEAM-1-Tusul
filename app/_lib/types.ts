@@ -41,6 +41,7 @@ export interface Recipe {
   instructions: string[];
   instructionsMn: string[];
   category: RecipeCategory;
+  image?: string;
 }
 
 export interface ShoppingListItem {
