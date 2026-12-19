@@ -1,0 +1,84 @@
+
+/* ───────── Home scroll story (app/_components/landing/scrollStory.tsx) ───────── */
+.story { position: relative; height: 560vh; width: 100vw; margin-left: calc(50% - 50vw); margin-top: 24px; }
+.story-sticky { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; isolation: isolate; perspective: 1400px; }
+.story-glow { position: absolute; inset: 0; z-index: -2; background:
+  radial-gradient(60% 50% at 50% 62%, rgba(236,148,67,.16), transparent 70%),
+  radial-gradient(40% 35% at 50% 70%, rgba(201,115,47,.18), transparent 70%); }
+
+/* giant word behind the object: solid cream + offset orange ghost */
+.story-word { position: absolute; inset: 0; z-index: -1; display: grid; place-items: center; pointer-events: none; }
+.story-word span { grid-area: 1 / 1; font-family: var(--font-display), serif; font-weight: 700; font-style: italic; line-height: .8;
+  font-size: clamp(5rem, 19vw, 19rem); letter-spacing: -.04em; white-space: nowrap; transform: translateY(-14vh); }
+.story-word-solid { color: rgba(244,237,229,.07); }
+.story-word-ghost { color: transparent; -webkit-text-stroke: 1.5px rgba(236,148,67,.55); transform: translate(.06em, calc(-14vh + .08em)) !important; }
+
+/* centre objects */
+.story-object { position: absolute; left: 50%; top: 50%; width: min(48vmin, 460px); translate: -50% -50%; will-change: transform, opacity;
+  filter: drop-shadow(0 40px 40px rgba(0,0,0,.55)); }
+.story-object img { width: 100%; height: auto; display: block; }
+.story-steamer { width: min(58vmin, 560px); }
+
+/* falling ingredients: origin sits at the pot mouth */
+.story-fall-origin { position: absolute; left: 50%; top: calc(50% + 14vh - 15vmin); width: 0; height: 0; z-index: 0; }
+.story-pot { z-index: 1; }
+.story-fall { position: absolute; left: 0; top: 0; translate: -50% -50%; will-change: transform, opacity; filter: drop-shadow(0 14px 12px rgba(0,0,0,.45)); }
+.story-fall img { object-fit: contain; }
+
+/* steam */
+.story-steam { position: absolute; left: 50%; bottom: 62%; width: 70%; height: 70%; translate: -50% 0; pointer-events: none; }
+.story-steam span { position: absolute; bottom: 0; width: 26%; aspect-ratio: 1; border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,250,240,.38), rgba(255,250,240,0) 68%); filter: blur(14px);
+  animation: story-steam 4.2s ease-in infinite; opacity: 0; }
+.story-steam span:nth-child(1) { left: 8%; animation-delay: 0s; }
+.story-steam span:nth-child(2) { left: 28%; animation-delay: .8s; }
+.story-steam span:nth-child(3) { left: 46%; animation-delay: 1.7s; }
+.story-steam span:nth-child(4) { left: 62%; animation-delay: 2.4s; }
+.story-steam span:nth-child(5) { left: 36%; animation-delay: 3.2s; }
+@keyframes story-steam {
+  0% { transform: translateY(20%) scale(.6); opacity: 0; }
+  25% { opacity: .9; }
+  100% { transform: translateY(-160%) translateX(12%) scale(1.8); opacity: 0; }
+}
+
+/* 3D ring of recipe cards around the plate */
+.story-ring-wrap { position: absolute; left: 58%; top: 56%; width: 0; height: 0; transform-style: preserve-3d; --ring-r: clamp(160px, 24vw, 360px); }
+.story-ring { position: absolute; left: 0; top: 0; transform-style: preserve-3d; }
+.story-card { position: absolute; left: 0; top: 0; width: clamp(96px, 13vw, 170px); aspect-ratio: 2 / 3; margin: calc(clamp(96px, 13vw, 170px) * -.75) 0 0 calc(clamp(96px, 13vw, 170px) * -.5);
+  border-radius: 18px; overflow: hidden; backface-visibility: hidden; background: var(--surface);
+  box-shadow: 0 24px 50px rgba(0,0,0,.55), inset 0 0 0 1px var(--line); transition: box-shadow .2s; }
+.story-card img { object-fit: cover; }
+.story-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(13,11,10,.85), transparent 45%); }
+.story-card-name { position: absolute; left: 12px; right: 12px; bottom: 10px; z-index: 1; color: var(--ink); font-family: var(--font-display), serif;
+  font-weight: 600; font-size: clamp(.8rem, 1.3vw, 1.05rem); }
+.story-card:hover, .story-card:focus-visible { box-shadow: 0 24px 50px rgba(0,0,0,.55), inset 0 0 0 2px var(--accent); }
+.story-plate { position: absolute; left: 0; top: 0; width: min(46vmin, 440px); translate: -50% -92%; transform-style: preserve-3d;
+  filter: drop-shadow(0 30px 34px rgba(0,0,0,.6)); pointer-events: none; }
+.story-plate img { width: 100%; height: auto; display: block; }
+
+/* copy */
+.story-copy-col { position: absolute; left: clamp(16px, 5vw, 72px); top: 50%; translate: 0 -50%; width: min(380px, 36vw); z-index: 3; }
+.story-copy { position: absolute; left: 0; top: 0; translate: 0 -50%; width: 100%; }
+.story-eyebrow { color: var(--accent); font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; margin: 0 0 10px; }
+.story-eyebrow span { font-weight: 700; }
+.story-title { font-family: var(--font-display), serif; font-size: clamp(1.9rem, 3.6vw, 3.2rem); line-height: 1.02; letter-spacing: -.02em; margin: 0 0 12px; color: var(--ink); }
+.story-text { color: var(--muted); line-height: 1.55; margin: 0; }
+.story-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+
+.story-rail { position: absolute; right: clamp(14px, 3vw, 40px); top: 50%; height: 30vh; width: 2px; translate: 0 -50%; background: var(--line); border-radius: 2px; overflow: hidden; }
+.story-rail span { position: absolute; inset: 0; background: var(--accent); transform-origin: top; }
+.story-hint { position: absolute; left: 50%; bottom: 22px; translate: -50% 0; margin: 0; color: var(--muted); font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; }
+
+@media (max-width: 760px) {
+  .story-copy-col { left: 16px; right: 16px; width: auto; top: auto; bottom: 64px; translate: none; }
+  .story-copy { top: auto; bottom: 0; translate: none; padding: 16px; border-radius: 18px; background: rgba(13,11,10,.72); backdrop-filter: blur(10px); }
+  .story-object, .story-fall-origin { top: 40%; }
+  .story-ring-wrap { top: 44%; left: 50%; --ring-r: clamp(130px, 36vw, 220px); }
+  .story-fall-origin { top: calc(40% + 14vh - 15vmin); }
+  .story-word span { transform: translateY(-20vh); }
+  .story-word-ghost { transform: translate(.06em, calc(-20vh + .08em)) !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .story-steam span { animation: none; opacity: .5; }
+  .story-fall { display: none; }
+}
