@@ -2,15 +2,14 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { pantryApi, recipeApi, shoppingApi } from "../_lib/api";
-import { formatAmount, ingredientName, recipeName } from "../_lib/localize";
+import { formatAmount, ingredientName } from "../_lib/localize";
 import { pantryToAvailable, recommendRecipes } from "../_lib/recipeMatcher";
 import { PantryItem, Recipe, ShoppingListItem } from "../_lib/types";
 import { useLanguage } from "../_components/languageContext";
 import { useAuth } from "../_components/authContext";
 import FoodIcon from "../_components/foodIcon";
-import { recipePhoto } from "../_lib/foodPhotos";
-import Image from "next/image";
 import { AccentTitle, Eyebrow } from "../_components/accentTitle";
+import HeroPlate from "../_components/heroPlate";
 import ProtectedPage from "../_components/protectedPage";
 import LoadingState from "../_components/loadingState";
 import Notification from "../_components/notification";
@@ -53,8 +52,8 @@ function DashboardContent() {
   const topMatches = allMatches.slice(0, 3);
   const cookableCount = allMatches.filter((match) => match.matchPercentage === 100).length;
 
-  const featured = topMatches[0]?.recipe;
-  const featuredPhoto = featured ? recipePhoto(featured) : null;
+  const readyMatches = allMatches.filter((match) => match.matchPercentage === 100);
+  const heroRecipes = (readyMatches.length > 0 ? readyMatches : topMatches).map((match) => match.recipe);
   const stats = [
     { href: "/fridge", icon: "🧊", value: pantryToAvailable(pantryItems).length, label: t("dashboard.inFridge") },
     { href: "/shopping_list", icon: "🛒", value: itemsToBuy.length, label: t("dashboard.toBuy") },
@@ -85,26 +84,7 @@ function DashboardContent() {
           </div>
         </div>
 
-        {featured && (
-          <Link href={`/recipes/${featured._id}`} className="hero-plate" aria-label={recipeName(featured, language)}>
-            <span className="plate-glow" aria-hidden />
-            <span className="plate">
-              {featuredPhoto ? (
-                <Image src={featuredPhoto} alt="" fill sizes="(max-width: 900px) 80vw, 460px" priority />
-              ) : (
-                <span className="plate-emoji" aria-hidden>🍲</span>
-              )}
-            </span>
-            <span className="plate-badge">
-              <svg viewBox="0 0 100 100" aria-hidden>
-                <defs><path id="badge-circle" d="M50 50 m-38 0 a38 38 0 1 1 76 0 a38 38 0 1 1 -76 0" /></defs>
-                <text><textPath href="#badge-circle">{`${t("dashboard.ready")} · ${t("dashboard.ready")} · ${t("dashboard.ready")} · `}</textPath></text>
-              </svg>
-              <b>{cookableCount}</b>
-            </span>
-            <span className="plate-name">{recipeName(featured, language)}</span>
-          </Link>
-        )}
+        <HeroPlate recipes={heroRecipes} readyCount={cookableCount} />
       </section>
 
       <section className="dash-block">

@@ -2,7 +2,8 @@ import Ingredients from "../models/IngredientsModel.js"
 
 export const getAllIngredients = async (req, res) => {
     try {
-        const ingredients = await Ingredients.find().sort({ name: 1 })
+        const ingredients = await Ingredients.find().sort({ name: 1 }).lean()
+        res.set("Cache-Control", "public, max-age=60, s-maxage=600, stale-while-revalidate=86400")
         res.status(200).json(ingredients)
     } catch (error) {
         res.status(400).json(error.message)

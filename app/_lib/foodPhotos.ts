@@ -1,6 +1,6 @@
 import { Ingredient, Recipe } from "./types";
 
-// Recipe photo: recipe.image if set, else public/recipes/<slug>.png
+// Recipe photo: recipe.image if set, else public/recipes/<slug>.webp
 //   slug = name before "(", lowercase, non-letters → "-"  ("Banshtai Tsai (Банштай цай)" → "banshtai-tsai")
 // Ingredient cut-outs: public/foods/<slug>.webp, listed here to avoid 404 probing.
 //   slug = nameEn without "(...)" and apostrophes  ("Mare's Milk" → "mares-milk", "Aarts (Drained Curd)" → "aarts")
@@ -61,7 +61,7 @@ export function slugify(text: string): string {
 export function recipePhoto(recipe: Pick<Recipe, "name" | "nameEn" | "image">): string | null {
   if (recipe.image) return recipe.image;
   const slug = slugify((recipe.name || recipe.nameEn || "").split("(")[0]);
-  return slug ? `/recipes/${slug}.png` : null;
+  return slug ? `/recipes/${slug}.webp` : null;
 }
 
 export function foodCutout(ingredient: Pick<Ingredient, "nameEn">): string | null {

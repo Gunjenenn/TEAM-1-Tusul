@@ -180,7 +180,7 @@ export default function ScrollStory() {
                   className="story-card"
                   style={{ transform: `rotateY(${(360 / CARDS.length) * i}deg) translateZ(var(--ring-r))` }}
                 >
-                  <Image src={`/recipes/${card.slug}.png`} alt="" fill sizes="180px" />
+                  <Image src={`/recipes/${card.slug}.webp`} alt="" fill sizes="180px" />
                   <span className="story-card-name">{card[language]}</span>
                 </Link>
               ))}
