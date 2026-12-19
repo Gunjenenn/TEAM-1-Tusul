@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import { LazyMotion, domAnimation } from "motion/react";
 import { pantryApi, recipeApi } from "../_lib/api";
 import { pantryToAvailable, recommendRecipes } from "../_lib/recipeMatcher";
 import { AvailableIngredient, Ingredient, PantryItem, Recipe } from "../_lib/types";
@@ -11,6 +12,7 @@ import EmptyState from "../_components/emptyState";
 import IngredientSelector from "../_components/ingredientSelector";
 import RecipeFilter, { RecipeFilterValues } from "../_components/recipeFilter";
 import RecipeGrid from "../_components/recipeGrid";
+import { AccentTitle, Eyebrow } from "../_components/accentTitle";
 
 function getSelectableIngredients(recipes: Recipe[], pantryItems: PantryItem[]): Ingredient[] {
   const ingredientsById = recipes.reduce<Record<string, Ingredient>>((result, recipe) => {
@@ -73,8 +75,10 @@ function RecipesContent() {
     });
 
   return (
+    <LazyMotion features={domAnimation}>
     <div>
-      <h1>{t("recipes.title")}</h1>
+      <Eyebrow>{t("recipes.eyebrow")}</Eyebrow>
+      <AccentTitle text={t("recipes.title")} className="page-title" />
       {error && <Notification type="error" message={error} />}
 
       <IngredientSelector
@@ -92,7 +96,9 @@ function RecipesContent() {
       ) : (
         <RecipeGrid matches={visibleMatches} />
       )}
+      
     </div>
+    </LazyMotion>
   );
 }
 

@@ -1,0 +1,11 @@
+/* FoodThumb — small ingredient picture tile for list rows */
+.food-thumb { flex: none; display: inline-grid; place-items: center; border-radius: 12px; background: rgba(255,255,255,.05); box-shadow: inset 0 0 0 1px var(--line); line-height: 1; }
+.food-thumb-sm { width: 30px; height: 30px; font-size: 16px; border-radius: 9px; }
+.food-thumb-md { width: 42px; height: 42px; font-size: 22px; }
+.food-thumb-lg { width: 54px; height: 54px; font-size: 28px; border-radius: 14px; }
+.food-thumb .food-icon-img { width: 86%; height: 86%; filter: drop-shadow(0 3px 3px rgba(0,0,0,.3)); }
+.thumb-row { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.shopping-item .checkbox-label { display: flex; align-items: center; gap: 12px; }
+.ingredient-status { display: flex; align-items: center; gap: 12px; }
+.ingredient-status-text { flex: 1; min-width: 0; }
+.search-results .thumb-row { width: 100%; gap: 10px; text-align: left; }

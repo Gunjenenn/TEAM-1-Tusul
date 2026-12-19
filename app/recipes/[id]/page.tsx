@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
+import { LazyMotion, domAnimation } from "motion/react";
 import { favoriteApi, mealPlanApi, pantryApi, recipeApi, shoppingApi } from "../../_lib/api";
 import { MEAL_TYPES } from "../../_lib/constants";
 import { getTodayString } from "../../_lib/format";
@@ -14,6 +15,9 @@ import ProtectedPage from "../../_components/protectedPage";
 import LoadingState from "../../_components/loadingState";
 import Notification from "../../_components/notification";
 import EmptyState from "../../_components/emptyState";
+import ExplodedBowl from "../../_components/recipeBowl";
+import { AccentTitle } from "../../_components/accentTitle";
+import { FoodThumb } from "../../_components/foodIcon";
 
 const STATUS_BADGES: Record<IngredientStatus, { labelKey: TranslationKey; className: string }> = {
   available: { labelKey: "recipe.have", className: "badge badge-green" },
@@ -39,7 +43,8 @@ function IngredientRow({ checked }: { checked: CheckedIngredient }) {
 
   return (
     <li className="ingredient-status">
-      <div>
+      <FoodThumb ingredient={usedIngredient ?? recipeIngredient.ingredient} />
+      <div className="ingredient-status-text">
         <strong>{mainName}</strong> <span className="muted">{requiredAmount}</span>
         {alternativeNames.length > 0 && (
           <p className="muted small">{t("recipe.canReplace", { names: alternativeNames.join(", ") })}</p>
@@ -144,19 +149,32 @@ function RecipeDetailContent() {
   if (hasAddedMissing) addButtonText = t("recipe.added");
 
   return (
+    <LazyMotion features={domAnimation}>
     <div>
       <p><Link href="/recipes" className="muted">{t("recipe.back")}</Link></p>
 
-      <div className="card-row">
-        <div>
-          <span className="badge badge-brown">{t(`category.${recipe.category}`)}</span>
-          <h1>{recipeName(recipe, language)}</h1>
+      <div className="recipe-hero">
+        <ExplodedBowl match={match} />
+        <div className="recipe-hero-info">
+          <div className="card-row">
+            <div>
+              <span className="badge badge-brown">{t(`category.${recipe.category}`)}</span>
+              <AccentTitle text={recipeName(recipe, language)} className="detail-title" />
+            </div>
+            <button className={isFavorite ? "btn" : "btn btn-outline"} onClick={toggleFavorite}>
+              {isFavorite ? t("recipe.saved") : t("recipe.save")}
+            </button>
+          </div>
+          <p className="page-intro">{recipeDescription(recipe, language)}</p>
+          <div className="match-bar">
+            <div
+              className={`match-fill ${match.matchPercentage === 100 ? "match-full" : match.matchPercentage >= 50 ? "match-half" : "match-low"}`}
+              style={{ width: `${match.matchPercentage}%` }}
+            />
+          </div>
+          <p className="match-text">{t("card.match", { percent: match.matchPercentage })} ({match.availableCount}/{match.totalCount})</p>
         </div>
-        <button className={isFavorite ? "btn" : "btn btn-outline"} onClick={toggleFavorite}>
-          {isFavorite ? t("recipe.saved") : t("recipe.save")}
-        </button>
       </div>
-      <p className="page-intro">{recipeDescription(recipe, language)}</p>
 
       {message && <Notification type={message.type} message={message.text} onClose={() => setMessage(null)} />}
 
@@ -219,6 +237,7 @@ function RecipeDetailContent() {
         </section>
       </div>
     </div>
+    </LazyMotion>
   );
 }
 

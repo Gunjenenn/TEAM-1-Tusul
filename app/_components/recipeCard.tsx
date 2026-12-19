@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ingredientName, recipeDescription, recipeName } from "../_lib/localize";
 import { RecipeMatch } from "../_lib/types";
 import { useLanguage } from "./languageContext";
+import { BowlArt } from "./recipeBowl";
 
 interface RecipeCardProps {
   match: RecipeMatch;
@@ -26,6 +27,10 @@ export default function RecipeCard({ match, onRemoveFavorite }: RecipeCardProps)
 
   return (
     <div className="card recipe-card">
+      <Link href={`/recipes/${recipe._id}`} className="bowl-stage" aria-label={recipeName(recipe, language)}>
+        <span className="bowl-scene" aria-hidden />
+        <span className="bowl-pot"><BowlArt recipe={recipe} /></span>
+      </Link>
       <div className="card-row">
         <span className="badge badge-brown">{t(`category.${recipe.category}`)}</span>
         <span className="muted small">{t("card.ingredientCount", { have: availableCount, total: totalCount })}</span>
