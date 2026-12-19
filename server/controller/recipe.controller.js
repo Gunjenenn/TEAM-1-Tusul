@@ -38,7 +38,8 @@ export const addRecipe = async (req, res) => {
 
 export const getRecipe = async (req, res) => {
    try {
-     const recipes = await Recipe.find().populate(populateIngredients).sort({ name: 1 })
+     const recipes = await Recipe.find().populate(populateIngredients).sort({ name: 1 }).lean()
+    res.set("Cache-Control", "public, max-age=60, s-maxage=600, stale-while-revalidate=86400")
     return res.status(200).json(recipes);
    } catch (error) {
     res.status(400).json(error.message)
@@ -47,8 +48,11 @@ export const getRecipe = async (req, res) => {
 
 export const getRecipeById = async (req, res) => {
     try {
-        const recipe = await Recipe.findById(req.params.recipeId).populate(populateIngredients)
-        if (recipe) return res.status(200).json(recipe)
+        const recipe = await Recipe.findById(req.params.recipeId).populate(populateIngredients).lean()
+        if (recipe) {
+            res.set("Cache-Control", "public, max-age=60, s-maxage=600, stale-while-revalidate=86400")
+            return res.status(200).json(recipe)
+        }
         res.status(404).json("Жор олдсонгүй")
     } catch (error) {
         res.status(400).json(error.message)

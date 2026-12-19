@@ -58,6 +58,40 @@ async function apiRequest<T>(path: string, method: HttpMethod = "GET", body?: un
   return data as T;
 }
 
+const memoryCache = new Map<string, Promise<unknown>>();
+const CACHE_PREFIX = "api-cache:";
+const CACHE_TTL = 10 * 60 * 1000;
+
+function cachedRequest<T>(path: string): Promise<T> {
+  const hit = memoryCache.get(path);
+  if (hit) return hit as Promise<T>;
+
+  let stored: { at: number; data: T } | null = null;
+  try {
+    const raw = sessionStorage.getItem(CACHE_PREFIX + path);
+    if (raw) stored = JSON.parse(raw);
+  } catch {}
+
+  const network = apiRequest<T>(path).then((data) => {
+    try {
+      sessionStorage.setItem(CACHE_PREFIX + path, JSON.stringify({ at: Date.now(), data }));
+    } catch {}
+    return data;
+  });
+  network.catch(() => memoryCache.delete(path));
+
+  const result = stored && Date.now() - stored.at < CACHE_TTL ? Promise.resolve(stored.data) : network;
+  memoryCache.set(path, result);
+  return result;
+}
+
+function invalidateCache(path: string): void {
+  memoryCache.delete(path);
+  try {
+    sessionStorage.removeItem(CACHE_PREFIX + path);
+  } catch {}
+}
+
 function getErrorMessage(data: unknown): string {
   let message = "";
   if (typeof data === "string") message = data;
@@ -78,9 +112,12 @@ export const authApi = {
 };
 
 export const ingredientApi = {
-  getAll: () => apiRequest<Ingredient[]>("/ingredients"),
-  create: (ingredient: { name: string; nameEn: string; storageArea: string; expireDate: string }) =>
-    apiRequest<Ingredient>("/ingredients/addNewIngre", "POST", ingredient),
+  getAll: () => cachedRequest<Ingredient[]>("/ingredients"),
+  create: async (ingredient: { name: string; nameEn: string; storageArea: string; expireDate: string }) => {
+    const created = await apiRequest<Ingredient>("/ingredients/addNewIngre", "POST", ingredient);
+    invalidateCache("/ingredients");
+    return created;
+  },
 };
 
 export const pantryApi = {
@@ -93,8 +130,8 @@ export const pantryApi = {
 };
 
 export const recipeApi = {
-  getAll: () => apiRequest<Recipe[]>("/getRecipe"),
-  getById: (recipeId: string) => apiRequest<Recipe>(`/getRecipeById/${recipeId}`),
+  getAll: () => cachedRequest<Recipe[]>("/getRecipe"),
+  getById: (recipeId: string) => cachedRequest<Recipe>(`/getRecipeById/${recipeId}`),
 };
 
 export const shoppingApi = {
