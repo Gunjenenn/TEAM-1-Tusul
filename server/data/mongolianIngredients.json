@@ -1,7 +1,7 @@
 [
   { "Ingredient ID": 2001, "Ingredient Name": "Mutton", "Expiration Time (To Be Filled)": "3-5 days", "Storage Area (To Be Filled)": "Fridge", "Mongolian Translation (To Be Filled)": "Хонины мах" },
   { "Ingredient ID": 2002, "Ingredient Name": "Black Tea Leaves", "Expiration Time (To Be Filled)": "2 years", "Storage Area (To Be Filled)": "Pantry", "Mongolian Translation (To Be Filled)": "Хар цайны навч" },
-  { "Ingredient ID": 2003, "Ingredient Name": "Green Tea", "Expiration Time (To Be Filled)": "2 years", "Storage Area (To Be Filled)": "Pantry", "Mongolian Translation (To Be Filled)": "Ногоон цай" },
+  { "Ingredient ID": 2003, "Ingredient Name": "Brick Tea", "Expiration Time (To Be Filled)": "2 years", "Storage Area (To Be Filled)": "Pantry", "Mongolian Translation (To Be Filled)": "Шахмал цай" },
   { "Ingredient ID": 2004, "Ingredient Name": "Kefir", "Expiration Time (To Be Filled)": "1-2 weeks", "Storage Area (To Be Filled)": "Fridge", "Mongolian Translation (To Be Filled)": "Кефир" },
   { "Ingredient ID": 2005, "Ingredient Name": "Camel Milk", "Expiration Time (To Be Filled)": "3-5 days", "Storage Area (To Be Filled)": "Fridge", "Mongolian Translation (To Be Filled)": "Тэмээний сүү" },
   { "Ingredient ID": 2006, "Ingredient Name": "Mare's Milk", "Expiration Time (To Be Filled)": "1-2 days", "Storage Area (To Be Filled)": "Fridge", "Mongolian Translation (To Be Filled)": "Гүүний сүү" },
@@ -14,5 +14,7 @@
   { "Ingredient ID": 2013, "Ingredient Name": "Sheep Heart", "Expiration Time (To Be Filled)": "1-2 days", "Storage Area (To Be Filled)": "Fridge", "Mongolian Translation (To Be Filled)": "Хонины зүрх" },
   { "Ingredient ID": 2014, "Ingredient Name": "Blood Sausage", "Expiration Time (To Be Filled)": "1-2 days", "Storage Area (To Be Filled)": "Fridge", "Mongolian Translation (To Be Filled)": "Цусан хиам" },
   { "Ingredient ID": 2015, "Ingredient Name": "Sheep Back with Tail (Uuts)", "Expiration Time (To Be Filled)": "6 months", "Storage Area (To Be Filled)": "Freezer", "Mongolian Translation (To Be Filled)": "Ууц" },
-  { "Ingredient ID": 2016, "Ingredient Name": "Marmot", "Expiration Time (To Be Filled)": "3 months", "Storage Area (To Be Filled)": "Freezer", "Mongolian Translation (To Be Filled)": "Тарвага" }
+  { "Ingredient ID": 2016, "Ingredient Name": "Marmot", "Expiration Time (To Be Filled)": "3 months", "Storage Area (To Be Filled)": "Freezer", "Mongolian Translation (To Be Filled)": "Тарвага" },
+  { "Ingredient ID": 2017, "Ingredient Name": "Sheep Lungs", "Expiration Time (To Be Filled)": "1-2 days", "Storage Area (To Be Filled)": "Fridge", "Mongolian Translation (To Be Filled)": "Хонины уушги" },
+  { "Ingredient ID": 2018, "Ingredient Name": "Sheep Spleen", "Expiration Time (To Be Filled)": "1-2 days", "Storage Area (To Be Filled)": "Fridge", "Mongolian Translation (To Be Filled)": "Хонины дэлүү" }
 ]
