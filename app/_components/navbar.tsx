@@ -1,19 +1,11 @@
 "use client";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { TranslationKey } from "../_lib/translations";
 import { useAuth } from "./authContext";
 import { useLanguage } from "./languageContext";
+import FloatingDock from "./fridge/floatingDock";
 
-const PRIVATE_LINKS: { href: string; labelKey: TranslationKey }[] = [
-  { href: "/dashboard", labelKey: "nav.dashboard" },
-  { href: "/fridge", labelKey: "nav.fridge" },
-  { href: "/ingredients", labelKey: "nav.ingredients" },
-  { href: "/recipes", labelKey: "nav.recipes" },
-  { href: "/shopping_list", labelKey: "nav.shopping" },
-  { href: "/meal-planner", labelKey: "nav.mealPlan" },
-  { href: "/favorites", labelKey: "nav.favorites" },
-];
+const NO_DOCK = ["/", "/login", "/signup"];
 
 export default function Navbar() {
   const { user, logout } = useAuth();
@@ -26,44 +18,44 @@ export default function Navbar() {
     router.push("/login");
   };
 
-  const toggleLanguage = () => {
-    setLanguage(language === "mn" ? "en" : "mn");
-  };
-
   return (
-    <header className="navbar">
-      <div className="container navbar-inner">
-        <Link href="/" className="logo">{t("app.name")}</Link>
+    <>
+      <header className={pathname.startsWith("/fridge") ? "topbar dark" : "topbar"}>
+        <div className="container topbar-inner">
+          <Link href={user ? "/dashboard" : "/"} className="brand">
+            <span className="brand-mark" aria-hidden>🧊</span>
+            <span className="brand-name">{t("app.name")}</span>
+          </Link>
 
-        {user && (
-          <nav className="nav-links">
-            {PRIVATE_LINKS.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className={pathname.startsWith(link.href) ? "nav-link active" : "nav-link"}
-              >
-                {t(link.labelKey)}
-              </Link>
-            ))}
-          </nav>
-        )}
-
-        <div className="nav-user">
-          <button className="btn btn-outline btn-small" onClick={toggleLanguage}>{t("nav.switchLanguage")}</button>
-          {user ? (
-            <>
-              <Link href="/profile" className="nav-link">{user.username}</Link>
-              <button className="btn btn-outline btn-small" onClick={handleLogout}>{t("nav.logout")}</button>
-            </>
-          ) : (
-            <>
-              <Link href="/login" className="nav-link">{t("nav.login")}</Link>
-              <Link href="/signup" className="btn btn-small">{t("nav.signup")}</Link>
-            </>
-          )}
+          <div className="topbar-actions">
+            <button
+              className="chip-btn"
+              onClick={() => setLanguage(language === "mn" ? "en" : "mn")}
+              aria-label={t("nav.switchLanguage")}
+            >
+              {language === "mn" ? "EN" : "MN"}
+            </button>
+            {user ? (
+              <>
+                <Link href="/profile" className="avatar" aria-label={user.username} title={user.username}>
+                  {user.username.charAt(0).toUpperCase()}
+                </Link>
+                <button className="icon-btn" onClick={handleLogout} aria-label={t("nav.logout")} title={t("nav.logout")}>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+                    <path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 17l5-5-5-5M15 12H4" />
+                  </svg>
+                </button>
+              </>
+            ) : (
+              <>
+                <Link href="/login" className="chip-btn">{t("nav.login")}</Link>
+                <Link href="/signup" className="chip-btn solid">{t("nav.signup")}</Link>
+              </>
+            )}
+          </div>
         </div>
-      </div>
-    </header>
+      </header>
+      {user && !NO_DOCK.includes(pathname) && <FloatingDock />}
+    </>
   );
 }
