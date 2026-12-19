@@ -8,6 +8,7 @@ import { useLanguage } from "../_components/languageContext";
 import ProtectedPage from "../_components/protectedPage";
 import LoadingState from "../_components/loadingState";
 import Notification from "../_components/notification";
+import { AccentTitle } from "../_components/accentTitle";
 
 interface ProfileStats {
   pantryCount: number;
@@ -74,7 +75,7 @@ function ProfileContent() {
 
   return (
     <div>
-      <h1>{t("profile.title")}</h1>
+      <AccentTitle text={t("profile.title")} className="page-title" />
       {message && <Notification type={message.type} message={message.text} onClose={() => setMessage(null)} />}
 
       {profile && (

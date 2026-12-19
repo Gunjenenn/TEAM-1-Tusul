@@ -142,12 +142,27 @@ const removeDuplicates = async () => {
   await Recipe.syncIndexes();
 };
 
+// Renamed dishes: rename the existing document so favorites / meal plans keep pointing at it.
+const RECIPE_RENAMES = [
+  { from: "Gedes Dotor (Гэдэс дотор)", to: "Tavan Tsul (Таван цул)", nameEn: "Tavan Tsul" },
+];
+
+const renameRecipes = async () => {
+  for (const rename of RECIPE_RENAMES) {
+    const alreadyRenamed = await Recipe.exists({ name: rename.to });
+    if (alreadyRenamed) continue;
+    const result = await Recipe.updateOne({ name: rename.from }, { $set: { name: rename.to, nameEn: rename.nameEn } });
+    if (result.modifiedCount) console.log("Renamed recipe:", rename.from, "->", rename.to);
+  }
+};
+
 const runSeed = async () => {
   try {
     await mongoose.connect(process.env.MONGODB_URI);
     console.log("MongoDB connected");
     await removeDuplicates();
     await seedIngredients();
+    await renameRecipes();
     await seedRecipes();
     console.log("Seed finished");
   } catch (error) {

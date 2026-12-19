@@ -6,6 +6,7 @@ import { TranslationKey } from "../_lib/translations";
 import { PantryFormValues, PantryItem } from "../_lib/types";
 import IngredientForm from "./ingredientForm";
 import { useLanguage } from "./languageContext";
+import { FoodThumb } from "./foodIcon";
 
 interface IngredientCardProps {
   item: PantryItem;
@@ -34,9 +35,12 @@ export default function IngredientCard({ item, onUpdate, onDelete }: IngredientC
   return (
     <div className="card ingredient-card">
       <div className="card-row">
-        <div>
+        <div className="thumb-row">
+          <FoodThumb ingredient={item.ingredient} size="lg" />
+          <div>
           <h3>{ingredientName(item.ingredient, language)}</h3>
           <p className="muted small">{t(storageKey(item.ingredient.storageArea))}</p>
+          </div>
         </div>
         <span className={status.className}>{t(status.labelKey)}</span>
       </div>

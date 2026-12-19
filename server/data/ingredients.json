@@ -141,10 +141,10 @@
   },
   {
     "Ingredient ID": 26,
-    "Ingredient Name": "Beef Stock",
+    "Ingredient Name": "Meat Broth",
     "Expiration Time (To Be Filled)": "3-4 days",
     "Storage Area (To Be Filled)": "Fridge",
-    "Mongolian Translation (To Be Filled)": "Үхрийн махан шөл"
+    "Mongolian Translation (To Be Filled)": "Махан шөл"
   },
   {
     "Ingredient ID": 27,
@@ -1247,10 +1247,10 @@
   },
   {
     "Ingredient ID": 193,
-    "Ingredient Name": "Lamb Mince",
+    "Ingredient Name": "Minced Mutton",
     "Expiration Time (To Be Filled)": "1-2 days",
     "Storage Area (To Be Filled)": "Fridge",
-    "Mongolian Translation (To Be Filled)": "Хурганы татсан мах"
+    "Mongolian Translation (To Be Filled)": "Хонины татсан мах"
   },
   {
     "Ingredient ID": 194,
@@ -2955,10 +2955,10 @@
   },
   {
     "Ingredient ID": 452,
-    "Ingredient Name": "Lamb Kidney",
+    "Ingredient Name": "Sheep Kidney",
     "Expiration Time (To Be Filled)": "1-2 days",
     "Storage Area (To Be Filled)": "Fridge",
-    "Mongolian Translation (To Be Filled)": "Хурганы бөөр"
+    "Mongolian Translation (To Be Filled)": "Хонины бөөр"
   },
   {
     "Ingredient ID": 453,
@@ -6420,10 +6420,10 @@
   },
   {
     "Ingredient ID": 956,
-    "Ingredient Name": "Lamb Fat",
+    "Ingredient Name": "Sheep Tail Fat",
     "Expiration Time (To Be Filled)": "1 week",
     "Storage Area (To Be Filled)": "Fridge",
-    "Mongolian Translation (To Be Filled)": "Хурганы өөх"
+    "Mongolian Translation (To Be Filled)": "Хонины сүүл"
   },
   {
     "Ingredient ID": 957,

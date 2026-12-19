@@ -11,6 +11,7 @@ import Notification from "../_components/notification";
 import EmptyState from "../_components/emptyState";
 import IngredientSearch from "../_components/ingredientSearch";
 import ShoppingListItem from "../_components/shoppingListItem";
+import { AccentTitle } from "../_components/accentTitle";
 
 function ShoppingListContent() {
   const { language, t } = useLanguage();
@@ -89,7 +90,7 @@ function ShoppingListContent() {
 
   return (
     <div>
-      <h1>{t("shopping.title")}</h1>
+      <AccentTitle text={t("shopping.title")} className="page-title" />
       <p className="page-intro">{t("shopping.hint")}</p>
       {message && <Notification type={message.type} message={message.text} onClose={() => setMessage(null)} />}
 

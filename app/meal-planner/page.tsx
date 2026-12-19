@@ -11,6 +11,7 @@ import ProtectedPage from "../_components/protectedPage";
 import LoadingState from "../_components/loadingState";
 import Notification from "../_components/notification";
 import EmptyState from "../_components/emptyState";
+import { AccentTitle } from "../_components/accentTitle";
 
 function MealPlannerContent() {
   const { language, t } = useLanguage();
@@ -69,7 +70,7 @@ function MealPlannerContent() {
 
   return (
     <div>
-      <h1>{t("mealPlan.title")}</h1>
+      <AccentTitle text={t("mealPlan.title")} className="page-title" />
       {error && <Notification type="error" message={error} onClose={() => setError("")} />}
 
       <form className="card filter-bar" onSubmit={handleAdd}>

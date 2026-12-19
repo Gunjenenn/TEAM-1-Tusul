@@ -3,6 +3,7 @@ import { useState } from "react";
 import { ingredientName } from "../_lib/localize";
 import { Ingredient } from "../_lib/types";
 import { useLanguage } from "./languageContext";
+import { FoodThumb } from "./foodIcon";
 
 interface IngredientSearchProps {
   ingredients: Ingredient[];
@@ -53,7 +54,8 @@ export default function IngredientSearch({ ingredients, selected, onSelect }: In
           {results.length === 0 && <li className="muted">{t("shopping.noMatch")}</li>}
           {results.map((ingredient) => (
             <li key={ingredient._id}>
-              <button type="button" onClick={() => handlePick(ingredient)}>
+              <button type="button" className="thumb-row" onClick={() => handlePick(ingredient)}>
+                <FoodThumb ingredient={ingredient} size="sm" />
                 {ingredientName(ingredient, language)}
               </button>
             </li>

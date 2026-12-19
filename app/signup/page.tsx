@@ -6,6 +6,7 @@ import { authApi } from "../_lib/api";
 import { useAuth } from "../_components/authContext";
 import { useLanguage } from "../_components/languageContext";
 import Notification from "../_components/notification";
+import { AccentTitle } from "../_components/accentTitle";
 
 export default function Signup() {
   const router = useRouter();
@@ -43,7 +44,7 @@ export default function Signup() {
 
   return (
     <form className="card auth-card" onSubmit={handleSignup}>
-      <h1>{t("auth.signup")}</h1>
+      <AccentTitle text={t("auth.signup")} className="page-title" />
       {error && <Notification type="error" message={error} />}
       <label>
         {t("auth.username")}
