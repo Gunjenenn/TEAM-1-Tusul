@@ -2,6 +2,7 @@
 import { formatAmount, ingredientName } from "../_lib/localize";
 import { ShoppingListItem as ShoppingItem } from "../_lib/types";
 import { useLanguage } from "./languageContext";
+import { FoodThumb } from "./foodIcon";
 
 interface ShoppingListItemProps {
   item: ShoppingItem;
@@ -21,6 +22,7 @@ export default function ShoppingListItem({ item, onPurchase, onDelete }: Shoppin
           disabled={item.isPurchased}
           onChange={() => onPurchase(item)}
         />
+        <FoodThumb ingredient={item.ingredient} />
         <span>
           <strong>{ingredientName(item.ingredient, language)}</strong>{" "}
           <span className="muted">{formatAmount(item.quantity, item.unit, language)}</span>

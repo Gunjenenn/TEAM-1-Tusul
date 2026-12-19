@@ -9,6 +9,7 @@ import LoadingState from "../_components/loadingState";
 import Notification from "../_components/notification";
 import EmptyState from "../_components/emptyState";
 import RecipeGrid from "../_components/recipeGrid";
+import { AccentTitle } from "../_components/accentTitle";
 
 function FavoritesContent() {
   const { t } = useLanguage();
@@ -43,7 +44,7 @@ function FavoritesContent() {
 
   return (
     <div>
-      <h1>{t("favorites.title")}</h1>
+      <AccentTitle text={t("favorites.title")} className="page-title" />
       {error && <Notification type="error" message={error} />}
 
       {matches.length === 0 ? (

@@ -6,6 +6,7 @@ import { authApi } from "../_lib/api";
 import { useAuth } from "../_components/authContext";
 import { useLanguage } from "../_components/languageContext";
 import Notification from "../_components/notification";
+import { AccentTitle } from "../_components/accentTitle";
 
 export default function Login() {
   const router = useRouter();
@@ -42,7 +43,7 @@ export default function Login() {
 
   return (
     <form className="card auth-card" onSubmit={handleLogin}>
-      <h1>{t("auth.login")}</h1>
+      <AccentTitle text={t("auth.login")} className="page-title" />
       {error && <Notification type="error" message={error} />}
       <label>
         {t("auth.email")}

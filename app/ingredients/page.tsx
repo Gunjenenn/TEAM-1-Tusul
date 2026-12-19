@@ -10,6 +10,8 @@ import LoadingState from "../_components/loadingState";
 import Notification from "../_components/notification";
 import SearchBar from "../_components/searchBar";
 import IngredientForm from "../_components/ingredientForm";
+import { FoodThumb } from "../_components/foodIcon";
+import { AccentTitle } from "../_components/accentTitle";
 
 const PAGE_SIZE = 30;
 const EMPTY_NEW_INGREDIENT = { name: "", nameEn: "", storageArea: "Fridge", expireDate: "" };
@@ -76,7 +78,7 @@ function IngredientsContent() {
 
   return (
     <div>
-      <h1>{t("ingredients.title")}</h1>
+      <AccentTitle text={t("ingredients.title")} className="page-title" />
       {message && <Notification type={message.type} message={message.text} onClose={() => setMessage(null)} />}
 
       <div className="filter-bar">
@@ -97,7 +99,9 @@ function IngredientsContent() {
       <ul className="list">
         {filteredIngredients.slice(0, visibleCount).map((ingredient) => (
           <li key={ingredient._id} className="list-row">
-            <div>
+            <div className="thumb-row">
+              <FoodThumb ingredient={ingredient} />
+              <div>
               <strong>{ingredientName(ingredient, language)}</strong>{" "}
               <span className="muted small">
                 {t(storageKey(ingredient.storageArea))} ·{" "}
@@ -106,6 +110,7 @@ function IngredientsContent() {
               {pantryIngredientIds.includes(ingredient._id) && (
                 <span className="badge badge-green">{t("ingredients.inFridge")}</span>
               )}
+              </div>
             </div>
 
             {addingId === ingredient._id ? (
