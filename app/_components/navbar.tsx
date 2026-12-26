@@ -23,7 +23,6 @@ export default function Navbar() {
       <header className={pathname.startsWith("/fridge") ? "topbar dark" : "topbar"}>
         <div className="container topbar-inner">
           <Link href={user ? "/dashboard" : "/"} className="brand">
-            <span className="brand-mark" aria-hidden>🧊</span>
             <span className="brand-name">{t("app.name")}</span>
           </Link>
 

@@ -45,9 +45,9 @@ export function BowlArt({ recipe, priority = false }: { recipe: Recipe; priority
           <stop offset="1" stopColor="#6d4a31" />
         </linearGradient>
         <radialGradient id={id("broth")} cx="0.45" cy="0.35" r="0.75">
-          <stop offset="0" stopColor={isDairy ? "#fffaf0" : "#f0b266"} />
-          <stop offset="0.6" stopColor={isDairy ? "#f1e2c2" : "#c7702c"} />
-          <stop offset="1" stopColor={isDairy ? "#cdb68a" : "#7a3a12"} />
+          <stop offset="0" stopColor={isDairy ? "#fffaf0" : "#e3cdb2"} />
+          <stop offset="0.6" stopColor={isDairy ? "#f1e2c2" : "#c5a990"} />
+          <stop offset="1" stopColor={isDairy ? "#cdb68a" : "#8f7458"} />
         </radialGradient>
         <radialGradient id={id("board")} cx="0.5" cy="0.5" r="0.5">
           <stop offset="0" stopColor="#000" stopOpacity="0.55" />

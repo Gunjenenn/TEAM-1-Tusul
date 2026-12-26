@@ -70,15 +70,15 @@ function woodTexture(): CanvasTexture {
   c.height = 1024;
   const g = c.getContext("2d")!;
   const base = g.createLinearGradient(0, 0, 0, c.height);
-  base.addColorStop(0, "#3e1d0d");
-  base.addColorStop(0.5, "#6a3418");
-  base.addColorStop(1, "#4c2410");
+  base.addColorStop(0, "#5a5044");
+  base.addColorStop(0.5, "#6b5f50");
+  base.addColorStop(1, "#5e5346");
   g.fillStyle = base;
   g.fillRect(0, 0, c.width, c.height);
   for (let i = 0; i < 340; i++) {
     const y = Math.random() * c.height;
     const dark = Math.random() < 0.6;
-    g.strokeStyle = dark ? `rgba(40,16,6,${0.08 + Math.random() * 0.22})` : `rgba(214,150,96,${0.05 + Math.random() * 0.14})`;
+    g.strokeStyle = dark ? `rgba(40,34,28,${0.08 + Math.random() * 0.22})` : `rgba(197,169,144,${0.05 + Math.random() * 0.14})`;
     g.lineWidth = 0.6 + Math.random() * 2.4;
     g.beginPath();
     const amp = 1 + Math.random() * 5;
@@ -127,11 +127,11 @@ export default function BowlCanvas({ progress, onReady }: { progress: MotionValu
     const camera = new PerspectiveCamera(28, 1, 0.1, 50);
     camera.position.set(0, 0, 8.5);
 
-    scene.add(new HemisphereLight("#ffe9d6", "#2a1a12", 0.45));
-    const key = new DirectionalLight("#ffd7ad", 2.6);
+    scene.add(new HemisphereLight("#f4f0e9", "#6b5f50", 0.45));
+    const key = new DirectionalLight("#f4f0e9", 2.4);
     key.position.set(-3, 4, 5);
     scene.add(key);
-    const rim = new DirectionalLight("#ff8a3c", 1.8);
+    const rim = new DirectionalLight("#c5a990", 1.2);
     rim.position.set(4, -1, -3);
     scene.add(rim);
 

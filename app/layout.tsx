@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { Inter, Playfair_Display } from "next/font/google";
+import { Lora, Manrope } from "next/font/google";
 import "./globals.css";
 import { AuthProvider } from "./_components/authContext";
 import { LanguageProvider } from "./_components/languageContext";
@@ -8,8 +8,8 @@ import Navbar from "./_components/navbar";
 import LoadingState from "./_components/loadingState";
 import ScrollBackdrop from "./_components/scrollBackdrop";
 
-const display = Playfair_Display({ subsets: ["latin", "cyrillic"], weight: ["500", "600", "700"], style: ["normal", "italic"], variable: "--font-display", display: "swap" });
-const sans = Inter({ subsets: ["latin", "cyrillic"], variable: "--font-sans", display: "swap" });
+const display = Lora({ subsets: ["latin", "cyrillic"], weight: ["500", "600", "700"], variable: "--font-display", display: "swap" });
+const sans = Manrope({ subsets: ["latin", "cyrillic"], variable: "--font-sans", display: "swap" });
 
 export const metadata: Metadata = {
   title: "Tanii Minii kiichen",
