@@ -68,19 +68,32 @@ function cachedRequest<T>(path: string): Promise<T> {
 
   let stored: { at: number; data: T } | null = null;
   try {
-    const raw = sessionStorage.getItem(CACHE_PREFIX + path);
+    const raw = localStorage.getItem(CACHE_PREFIX + path);
     if (raw) stored = JSON.parse(raw);
   } catch {}
 
+  if (stored && Date.now() - stored.at < CACHE_TTL) {
+    const fresh = Promise.resolve(stored.data);
+    memoryCache.set(path, fresh);
+    return fresh;
+  }
+
   const network = apiRequest<T>(path).then((data) => {
     try {
-      sessionStorage.setItem(CACHE_PREFIX + path, JSON.stringify({ at: Date.now(), data }));
+      localStorage.setItem(CACHE_PREFIX + path, JSON.stringify({ at: Date.now(), data }));
     } catch {}
     return data;
   });
-  network.catch(() => memoryCache.delete(path));
 
-  const result = stored && Date.now() - stored.at < CACHE_TTL ? Promise.resolve(stored.data) : network;
+  if (stored) {
+    network.catch(() => {});
+    const stale = Promise.resolve(stored.data);
+    memoryCache.set(path, stale);
+    return stale;
+  }
+
+  network.catch(() => memoryCache.delete(path));
+  const result = network;
   memoryCache.set(path, result);
   return result;
 }
@@ -88,7 +101,7 @@ function cachedRequest<T>(path: string): Promise<T> {
 function invalidateCache(path: string): void {
   memoryCache.delete(path);
   try {
-    sessionStorage.removeItem(CACHE_PREFIX + path);
+    localStorage.removeItem(CACHE_PREFIX + path);
   } catch {}
 }
 

@@ -39,7 +39,7 @@ export const addRecipe = async (req, res) => {
 export const getRecipe = async (req, res) => {
    try {
      const recipes = await Recipe.find().populate(populateIngredients).sort({ name: 1 }).lean()
-    res.set("Cache-Control", "public, max-age=60, s-maxage=600, stale-while-revalidate=86400")
+    res.set({ "Cache-Control": "public, max-age=60, s-maxage=600, stale-while-revalidate=86400", "Vercel-CDN-Cache-Control": "max-age=86400, stale-while-revalidate=604800" })
     return res.status(200).json(recipes);
    } catch (error) {
     res.status(400).json(error.message)
@@ -50,7 +50,7 @@ export const getRecipeById = async (req, res) => {
     try {
         const recipe = await Recipe.findById(req.params.recipeId).populate(populateIngredients).lean()
         if (recipe) {
-            res.set("Cache-Control", "public, max-age=60, s-maxage=600, stale-while-revalidate=86400")
+            res.set({ "Cache-Control": "public, max-age=60, s-maxage=600, stale-while-revalidate=86400", "Vercel-CDN-Cache-Control": "max-age=86400, stale-while-revalidate=604800" })
             return res.status(200).json(recipe)
         }
         res.status(404).json("Жор олдсонгүй")

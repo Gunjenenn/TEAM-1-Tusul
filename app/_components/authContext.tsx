@@ -1,6 +1,6 @@
 "use client";
 import { createContext, useContext, useEffect, useState } from "react";
-import { getToken, removeToken, saveToken } from "../_lib/api";
+import { getToken, recipeApi, removeToken, saveToken } from "../_lib/api";
 import { User } from "../_lib/types";
 
 interface AuthContextValue {
@@ -37,6 +37,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     if (token && !savedUser) removeToken();
     setUser(savedUser);
     setIsLoading(false);
+    recipeApi.getAll().catch(() => {});
   }, []);
 
   const login = (token: string) => {
